@@ -1,4 +1,4 @@
-This wiki document describes the way to use [is_bot](https://github.com/andhapp/is_bot) with [Devise](https://github.com/plataformatec/devise) and Rails 4. With Rails 4, a list of legitimate parameters need to be listed in the controller. As a result, we need to allow the `captcha_in_reverse` as a permitted field to the devise controller. Here's how you do it for sign up form in devise. `captcha_in_reverse` is the field added to your form to catch out any bots.
+This wiki document describes the way to use [is_bot](https://github.com/andhapp/is_bot) with [Devise](https://github.com/plataformatec/devise) and Rails 4. With Rails 4, a list of legitimate parameters need to be listed in the controller. As a result, we need to allow the `captcha_in_reverse` as a permitted field to the devise controller. Here's how you do it for sign up form in devise. `captcha_in_reverse` is the field added to your form to catch out any bots when you use is_bot gem.
 
 ## Assumptions
 
